@@ -87,6 +87,10 @@ This project was developed for:
 
 ---
 
+## Privacy and limitations
+
+This academic prototype uses local text files. Use fictional patient and doctor records only; it is not suitable for storing real medical information.
+
 ## 🔮 Future Improvements
 
 * 🔐 Admin Login System
